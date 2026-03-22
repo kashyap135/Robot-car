@@ -1,5 +1,5 @@
 /Nodemcu ESP8266 WIFI control car/
-#define BLYNK_TEMPLATE_ID        "TMPL3vES0qalS"
+#define BLYNK_TEMPLATE_ID        ""
 #define BLYNK_TEMPLATE_NAME      "Quickstart Device"
 #define BLYNK_PRINT Serial
 #include <ESP8266WiFi.h>
@@ -18,9 +18,9 @@ bool backward = 0;
 bool left = 0;
 bool right = 0;
 int Speed;
-char auth[] = "ShUlfli-ZCyxL6jfA7Lkwqr7098zeqHs"; //Enter your Blynk application auth token
-char ssid[] = "vnr"; //Enter your WIFI name
-char pass[] = "bassd"; //Enter your WIFI passowrd
+char auth[] = ""; //Enter your Blynk application auth token
+char ssid[] = ""; //Enter your WIFI name
+char pass[] = ""; //Enter your WIFI passowrd
 
 
 void setup() {
